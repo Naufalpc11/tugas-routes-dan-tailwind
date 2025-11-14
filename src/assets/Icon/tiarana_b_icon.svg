@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+<g id="icon-b">
+<g transform="translate(256,256) rotate(-30)">
+<rect x="-140" y="-60" width="280" height="120" rx="60" fill="#151C65"/>
+<line x1="0" y1="-56" x2="0" y2="56" stroke="#212C9F" stroke-width="12" opacity="0.9"/>
+</g>
+<path d="M360 300 C390 270 414 252 430 256 C425 276 401 302 372 316 C362 307 356 302 360 300 Z" fill="#212C9F" />
+</g>
+</svg>

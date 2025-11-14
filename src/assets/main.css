@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-primary: #1a237e;
+    --brand-secondary: #0f214f;
+    --brand-accent: #2f3df5;
+    --surface-muted: #f5f7fb;
+  }
+
+  * {
+    @apply scroll-smooth;
+  }
+
+  body {
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    background-color: var(--surface-muted);
+    color: #1f2a44;
+    @apply antialiased;
+  }
+
+  #app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@layer utilities {
+  @keyframes marquee {
+    0% {
+      transform: translateX(0);
+    }
+
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@layer base {
+  .article-detail-body p,
+  .article-detail-body li {
+    margin-bottom: 1rem;
+    line-height: 1.7;
+  }
+
+  .article-detail-body img {
+    max-width: 100%;
+    border-radius: 1rem;
+  }
+
+  i[class*='fa-'] {
+    color: #1a237e;
+  }
+
+  .button-icon i[class*='fa-'] {
+    color: currentColor !important;
+  }
+
+  #vue-devtools-anchor,
+  .vue-devtools__anchor {
+    display: none !important;
+  }
+}
+
+@layer components {
+  .contact-dialog-fade-enter-active,
+  .contact-dialog-fade-leave-active,
+  .bug-report-dialog-fade-enter-active,
+  .bug-report-dialog-fade-leave-active,
+  .bug-report-fade-enter-active,
+  .bug-report-fade-leave-active {
+    transition: opacity 0.2s ease;
+  }
+
+  .contact-dialog-fade-enter-from,
+  .contact-dialog-fade-leave-to,
+  .bug-report-dialog-fade-enter-from,
+  .bug-report-dialog-fade-leave-to,
+  .bug-report-fade-enter-from,
+  .bug-report-fade-leave-to {
+    opacity: 0;
+  }
+}

@@ -1,0 +1,19 @@
+@reference "../../assets/main.css";
+
+@layer components {
+  .hero-title {
+    @apply text-4xl font-extrabold leading-tight text-white shadow-lg;
+  }
+
+  .hero-subtitle {
+    @apply max-w-3xl text-white/90;
+  }
+
+  .hero-subtitle--primary {
+    @apply mt-4 text-lg;
+  }
+
+  .hero-subtitle--secondary {
+    @apply mt-3 text-base text-white/80;
+  }
+}

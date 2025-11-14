@@ -1,0 +1,31 @@
+@import '../../assets/main.css';
+
+@layer components {
+  .not-found {
+    @apply flex min-h-screen items-center justify-center bg-[#f5f7fb] px-4 py-20;
+  }
+
+  .not-found__content {
+    @apply max-w-2xl rounded-[28px] bg-white p-10 text-center shadow-[0_28px_60px_rgba(19,43,133,0.12)];
+  }
+
+  .not-found__code {
+    @apply text-6xl font-extrabold text-[#2f3df5];
+  }
+
+  .not-found__title {
+    @apply mt-4 text-3xl font-bold text-[#1a237e];
+  }
+
+  .not-found__description {
+    @apply mt-4 text-lg text-[#3b4861];
+  }
+
+  .not-found__actions {
+    @apply mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center;
+  }
+
+  .not-found__secondary {
+    color: #1a237e !important;
+  }
+}
